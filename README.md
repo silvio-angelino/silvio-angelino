@@ -5,9 +5,6 @@ Sei un agente segreto sotto copertura che deve
 smascherare una rete di spie straniere prima che
 il tempo scada.
 
-**Package:** `it.unicam.cs.mpgc.rpg130929`
-**Matricola:** 130929
-
 ---
 
 ## Come eseguire il progetto
